@@ -1,1 +1,1 @@
-Welcome to the 2-semestr-homework wiki!
+Welcome to the FaceIt wiki!
